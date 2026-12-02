@@ -44,7 +44,7 @@ My approach is simple: learn the fundamentals, practice in authorized environmen
 
 <p align="center">
   <img src="assets/terminal.svg"
-       width="100%"
+       width="70%"
        alt="Rafid's animated cybersecurity terminal"/>
 </p>
 
