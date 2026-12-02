@@ -29,7 +29,7 @@
 
 ---
 
-## `01` // WHOAMI
+## `01` WHOAMI
 
 I'm an aspiring cybersecurity professional interested in understanding how systems work, identifying security weaknesses, and learning how to protect digital environments.
 
@@ -44,7 +44,7 @@ My approach is simple: learn the fundamentals, practice in authorized environmen
 
 ---
 
-## `02` // TERMINAL
+## `02` TERMINAL
 
 <p align="center">
   <img src="assets/terminal.svg"
@@ -56,7 +56,7 @@ My approach is simple: learn the fundamentals, practice in authorized environmen
 
 ---
 
-## `03` // TECHNICAL ARSENAL
+## `03` TECHNICAL ARSENAL
 
 <table>
   <tr>
@@ -99,7 +99,7 @@ My approach is simple: learn the fundamentals, practice in authorized environmen
 
 ---
 
-## `04` // FEATURED OPERATIONS
+## `04` FEATURED OPERATIONS
 
 <p align="center">
   <b>Hands-on cybersecurity projects</b>
@@ -161,7 +161,7 @@ My approach is simple: learn the fundamentals, practice in authorized environmen
 
 ---
 
-## `05` // GITHUB INTELLIGENCE
+## `05` GITHUB INTELLIGENCE
 
 <p align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ff-islamRafid&query=%24.public_repos&label=PUBLIC%20REPOS&color=0B6E99&style=for-the-badge&logo=github"/>
@@ -190,7 +190,7 @@ My approach is simple: learn the fundamentals, practice in authorized environmen
 
 ---
 
-## `06` // CONTRIBUTION SNAKE
+## `06` CONTRIBUTION SNAKE
 
 <p align="center">
   <picture>
@@ -202,7 +202,7 @@ My approach is simple: learn the fundamentals, practice in authorized environmen
 
 ---
 
-## `07` // LEARNING ROADMAP
+## `07` LEARNING ROADMAP
 
 My current learning roadmap is focused on building strong foundations before moving into more advanced security work.
 
@@ -223,7 +223,7 @@ My current learning roadmap is focused on building strong foundations before mov
 
 ---
 
-## `08` // CAREER OBJECTIVE
+## `08` CAREER OBJECTIVE
 
 My long-term objective is to become a skilled Penetration Tester and Ethical Hacker.
 
@@ -233,7 +233,7 @@ I believe responsible security research begins with knowledge, authorization, an
 
 ---
 
-## `09` // ESTABLISH CONNECTION
+## `09` ESTABLISH CONNECTION
 
 <p align="center">
   <a href="https://github.com/f-islamRafid">
