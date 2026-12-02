@@ -4,11 +4,7 @@
 
 <h1 align="center">Curious. Hands-on. Always debugging. I'm Rafid </h1>
 
-<p align="center">
-  <img src="assets/soc-banner.gif"
-       width="100%"
-       alt="Rafid's Animated SOC Banner"/>
-</p>
+
 
 
 <h3 align="center">
